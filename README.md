@@ -10,8 +10,6 @@ https://doctor-appointment-booking-app-indol.vercel.app
 ### Admin Panel
 https://doctor-appointment-booking-app-a6ez.vercel.app
 
-### Backend API
-https://doctor-appointment-booking-app-a5ei.onrender.com
 
 ---
 
